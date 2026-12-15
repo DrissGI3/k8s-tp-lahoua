@@ -2,6 +2,6 @@ api:
   replicas: 1
   image:
     repository: ghcr.io/drissgi3/ensah-api
-    tag: "initial"
-frontend: { replicas: 1 }
-postgres: { storage: 1Gi }
+    tag: "c9d2168fb9804cddca51b89942c5c36cad6e6d69"
+frontend: {replicas: 1}
+postgres: {storage: 1Gi}
