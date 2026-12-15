@@ -1,0 +1,14 @@
+api:
+  image: { repository: nginxinc/nginx-unprivileged, tag: "1.27-alpine" }
+  replicas: 1
+  resources: { requests: { cpu: 50m, memory: 64Mi }, limits: { cpu: 200m, memory: 128Mi } }
+frontend:
+  image: { repository: nginxinc/nginx-unprivileged, tag: "1.27-alpine" }
+  replicas: 1
+  resources: { requests: { cpu: 50m, memory: 64Mi }, limits: { cpu: 200m, memory: 128Mi } }
+postgres:
+  image: { repository: postgres, tag: "16" }
+  storage: 1Gi
+  password: changeme
+  resources: { requests: { cpu: 100m, memory: 128Mi }, limits: { cpu: 500m, memory: 256Mi } }
+gateway: { name: eg, namespace: envoy-gateway-system }
